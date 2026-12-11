@@ -1,18 +1,32 @@
 {
   "todos": [
     {
-      "id": "2",
-      "title": "Hello Again World",
-      "deadline": "2000-01-01",
-      "completed": false,
+      "id": "1",
+      "title": "Hello World",
+      "deadline": "1900-01-01",
+      "completed": true,
       "archived": false
     },
     {
-      "title": "testowe zadanko",
-      "deadline": "2026-12-31",
+      "id": "2",
+      "title": "Hello Again World",
+      "deadline": "2000-01-01",
+      "completed": true,
+      "archived": true
+    },
+    {
+      "title": "drugie zadanie",
+      "deadline": "2026-12-24",
       "completed": false,
       "archived": false,
-      "id": "Wz49UkQlRYY"
+      "id": "fvtD4bbfBo0"
+    },
+    {
+      "deadline": "2026-12-17T23:00:00.000Z",
+      "title": "test",
+      "completed": false,
+      "archived": false,
+      "id": "znJXhdJNs94"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
